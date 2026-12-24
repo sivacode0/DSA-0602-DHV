@@ -1,0 +1,7 @@
+Farm_ID,State,Crop,Rainfall_mm,Fertilizer_kg_ha,Irrigation,Yield_t_ha,Season
+F01,Punjab,Wheat,450,180,Yes,4.8,Rabi
+F02,Tamil Nadu,Rice,980,150,Yes,4.1,Kharif
+F03,Maharashtra,Cotton,620,120,No,1.9,Kharif
+F04,Karnataka,Ragi,700,90,No,2.3,Kharif
+F05,Uttar Pradesh,Wheat,520,170,Yes,4.5,Rabi
+F06,Andhra Pradesh,Rice,1050,160,Yes,4.4,Kharif
